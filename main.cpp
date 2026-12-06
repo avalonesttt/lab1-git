@@ -10,6 +10,11 @@ double rectangleArea(double a, double b) {
     return a * b;
 }
 
+// Периметр прямоугольника со сторонами a и b
+double rectanglePerimeter(double a, double b) {
+    return 2 * (a + b);
+}
+
 // ==== Главная функция: меню ====
 
 int main() {
@@ -19,6 +24,7 @@ int main() {
     do {
         cout << "\n=== Вариант 1: расчёты для прямоугольника ===\n";
         cout << "1. Площадь\n";
+        cout << "2. Периметр\n";
         cout << "0. Выход\n";
         cout << "Выберите пункт: ";
         cin >> choice;
@@ -28,6 +34,11 @@ int main() {
             cout << "Введите стороны a и b: ";
             cin >> a >> b;
             cout << "Площадь = " << rectangleArea(a, b) << "\n";
+            break;
+        case 2:
+            cout << "Введите стороны a и b: ";
+            cin >> a >> b;
+            cout << "Периметр = " << rectanglePerimeter(a, b) << "\n";
             break;
         case 0:
             cout << "Работа завершена.\n";
