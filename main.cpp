@@ -1,5 +1,6 @@
 // Лабораторная работа 1. Вариант 1.
 // Выполнил: Бедарев Андрей, группа ПИ-63
+// lab1-copy Bedarev Andrey PI-63 Variant 1
 #include <iostream>
 #include <cmath>
 using namespace std;
